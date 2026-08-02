@@ -1,0 +1,20 @@
+{
+  "name": "crud_backend_products",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/chico20200/CRUD_Backend_products#readme",
+  "bugs": {
+    "url": "https://github.com/chico20200/CRUD_Backend_products/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chico20200/CRUD_Backend_products.git"
+  },
+  "license": "ISC",
+  "author": "Hico",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
